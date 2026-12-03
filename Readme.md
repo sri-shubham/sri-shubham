@@ -1,26 +1,69 @@
-# Greetings, Code Conjurers! 👋
+# Hey, I'm Shubham 👋
 
-Welcome to the enchanting world of Shubham, the tech-savvy Gopher 🚀, where lines of code dance to the rhythm of creativity and innovation. Join me in this magical journey through the vast landscapes of technology wonders, where I turn coffee into code and dreams into digital reality.
+**Software Engineer / Systems Builder / Open Source Contributor**
 
-## 🪄 Magical Feats in My Code Cauldron:
+`Go` · `Kubernetes` · `Distributed Systems` · `Applied AI`
 
-- **Microservices Maestro:** Crafting spells to migrate monoliths into agile microservices.
-- **RBAC Enchanter:** Weaving security spells for gRPC services with Role-Based Access Control.
-- **Metrics Mystic:** Diving into the mystical realms of tracing metrics and logging.
-- **Message Juggler:** A master at juggling messages with the RabbitMQ wand.
-- **ElasticSearch Sorcerer:** Riding the ElasticSearch waves for search and analytics adventures.
+[![Website](https://img.shields.io/badge/Website-181717?style=for-the-badge&logo=googlechrome&logoColor=white)](https://shubhamsrivastava.co.in/)
+[![Projects](https://img.shields.io/badge/Projects-181717?style=for-the-badge&logo=github&logoColor=white)](https://shubhamsrivastava.co.in/projects/)
 
-## Code Mantra:
+---
 
-```go
-func CraftMagic() {
-    // TODO: Infuse the code with a touch of sparkle! ✨
-}
+### 01 — About
+
+I build software that makes complex systems simpler to
+operate, observe and scale.
+
+```yaml
+engineer:
+  role: Senior Software Engineer
+  core: [Go, Kubernetes, Distributed Systems]
+  exploring: [Agentic AI, LLM Evaluations]
+  interests: [Open Source, System Design]
+  philosophy: "Simplicity is engineered."
 ```
 
-## 📍 Where to Witness My Spells:
+### 02 — Things I've built
 
-- 📚 Explore ancient scrolls on my [Blog](https://shubhamsrivastava.co.in/blog).
-- 🏰 Witness the grandeur of my coding citadel at [Projects](https://shubhamsrivastava.co.in/projects).
+| Project | Description | Stack |
+| :--- | :--- | :--- |
+| [**Crumbs**](https://github.com/sri-shubham/crumbs) | Context-first observability unifying errors, logs, metrics and traces | `Go` `OTel` |
+| [**FictionForge**](https://github.com/sri-shubham/fictionForge) | Evaluation-driven AI generation pipelines | `Python` `LLMs` |
+| [**Neon**](https://github.com/sri-shubham/neon) | Go API development tooling | `Go` |
 
-Ready to embark on this coding odyssey with me? Grab your keyboards, and let's conjure some tech magic! 🚀✨
+[Explore all projects ↗](https://shubhamsrivastava.co.in/projects/)
+
+### 03 — Engineering toolkit
+
+**Backend & Infrastructure**
+
+[![Stack](https://skillicons.dev/icons?i=go,kubernetes,docker,aws,linux,postgres,kafka,nginx,git)](https://skillicons.dev)
+
+**Applied AI**
+
+`LLM Integration` `Agentic Workflows`
+`Prompt Engineering` `Evaluation-Driven Development`
+
+### 04 — Writing & thinking
+
+- Context is the New Security Vulnerability
+- Pods Are No Longer the Right Scheduling Abstraction
+- Backpressure Is a Feature, Not a Failure
+- AI Is Creating More Software Than We Can Understand
+
+[Explore my engineering notes ↗](https://shubhamsrivastava.co.in/)
+
+### 05 — Currently exploring
+
+- Context-first observability in distributed systems.
+- Reliable agentic AI workflows.
+- Evaluation-driven software development.
+- AI-assisted engineering and business automation.
+
+---
+
+<div align="center">
+
+*Building systems that scale. Exploring ideas that matter.*
+
+</div>
